@@ -1,0 +1,30 @@
+# Terraform downloaded providers
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable value files
+*.tfvars
+*.tfvars.json
+
+# Terraform saved plans
+*.tfplan
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Sensitive files
+.aws/
+.env
+.env.*
+*.pem
+*.key
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
