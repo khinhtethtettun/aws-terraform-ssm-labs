@@ -55,8 +55,6 @@ resource "aws_vpc_security_group_ingress_rule" "endpoint_from_shared" {
   from_port                    = 443
   to_port                      = 443
 }
-
-# Endpoint inbound HTTPS from Workload EC2
 resource "aws_vpc_security_group_ingress_rule" "endpoint_from_workload" {
   security_group_id            = aws_security_group.endpoint.id
   referenced_security_group_id = aws_security_group.workload_ec2.id

@@ -59,11 +59,9 @@ resource "aws_route53_zone" "s3" {
   vpc {
     vpc_id = aws_vpc.shared.id
   }
-
   vpc {
     vpc_id = aws_vpc.workload.id
   }
-
   tags = {
     Name = "${var.project_name}-s3-phz"
   }
